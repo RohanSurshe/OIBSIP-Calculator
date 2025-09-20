@@ -1,0 +1,76 @@
+body {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f9f8f8, #cfdeee); 
+    
+}
+h1{
+    text-align: center;
+    position: fixed;
+    top:90px;
+}
+form {
+    width: 320px;
+    border: 2px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.2);
+}
+.display {
+    font-size: 22px;
+    padding: 20px;
+    border-radius: 10px;
+    outline: none;
+    margin-bottom: 15px;
+    border: 1px solid #aaa;
+    text-align: right;  
+    font-weight: bold;
+    background: #f8f8f8;
+    width: 100%;             
+    box-sizing: border-box; 
+}
+
+
+.button {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+input {
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+    background: #f1f1f1;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+input:hover {
+    background: #e0e0e0;
+    transform: scale(1.05);
+}
+
+input.operator {
+    background:orange;
+    color: #fff;
+}
+
+input.operator:hover {
+    background: rgba(248, 175, 38, 0.966);
+}
+
+input.equal {
+    background:orange;
+    color: #fff;
+}
+
+input.equal:hover {
+     background: rgba(248, 175, 38, 0.966);
+}
